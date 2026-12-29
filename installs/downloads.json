@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-28T16:31:59Z",
+  "updated": "2026-12-29T14:58:14Z",
   "note": "GitHub release-asset downloads (installable files only). A download is not a unique person.",
   "apps": [
     {
       "repo": "top-frame/top-frame",
       "name": "Top Frame",
-      "downloads": 1211,
-      "releases": 99,
-      "latest": "v5.1.11",
-      "latest_at": "2026-12-28T14:26:49Z"
+      "downloads": 1266,
+      "releases": 100,
+      "latest": "v5.1.12",
+      "latest_at": "2026-12-28T17:15:41Z"
     },
     {
       "repo": "macshed/autoframe",
@@ -99,5 +99,5 @@
       "latest_at": "2026-12-13T17:48:34Z"
     }
   ],
-  "total": 1445
+  "total": 1500
 }

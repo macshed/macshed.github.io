@@ -96,5 +96,19 @@
     "macshed/leakcheck": 200,
     "macshed/devreport": 0,
     "macshed/ai-humanizer": 10
+  },
+  "2026-12-29": {
+    "top-frame/top-frame": 1266,
+    "macshed/autoframe": 0,
+    "macshed/passdrill": 4,
+    "macshed/ClearMic": 0,
+    "macshed/FocusLockAI": 1,
+    "macshed/Keyflux": 0,
+    "macshed/zelquen": 0,
+    "macshed/banish": 1,
+    "top-frame/topframe-detect": 18,
+    "macshed/leakcheck": 200,
+    "macshed/devreport": 0,
+    "macshed/ai-humanizer": 10
   }
 }
