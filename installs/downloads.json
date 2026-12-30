@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-29T14:58:14Z",
+  "updated": "2026-12-30T14:15:52Z",
   "note": "GitHub release-asset downloads (installable files only). A download is not a unique person.",
   "apps": [
     {
       "repo": "top-frame/top-frame",
       "name": "Top Frame",
-      "downloads": 1266,
+      "downloads": 1277,
       "releases": 100,
       "latest": "v5.1.12",
       "latest_at": "2026-12-28T17:15:41Z"
@@ -99,5 +99,5 @@
       "latest_at": "2026-12-13T17:48:34Z"
     }
   ],
-  "total": 1500
+  "total": 1511
 }
