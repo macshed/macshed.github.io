@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-31T14:27:58Z",
+  "updated": "2027-01-01T14:55:07Z",
   "note": "GitHub release-asset downloads (installable files only). A download is not a unique person.",
   "apps": [
     {
       "repo": "top-frame/top-frame",
       "name": "Top Frame",
-      "downloads": 1332,
+      "downloads": 1356,
       "releases": 102,
       "latest": "v5.1.14",
       "latest_at": "2026-12-31T13:32:09Z"
@@ -62,9 +62,9 @@
       "repo": "macshed/banish",
       "name": "Banish",
       "downloads": 1,
-      "releases": 1,
-      "latest": "v0.2.0-beta.1",
-      "latest_at": "2026-12-22T19:20:25Z"
+      "releases": 2,
+      "latest": "v0.2.0-beta.2",
+      "latest_at": "2027-01-01T14:42:27Z"
     },
     {
       "repo": "top-frame/topframe-detect",
@@ -99,5 +99,5 @@
       "latest_at": "2026-12-13T17:48:34Z"
     }
   ],
-  "total": 1566
+  "total": 1590
 }
