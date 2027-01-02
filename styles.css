@@ -382,8 +382,7 @@ ul { padding: 0; list-style: none; }
 .app-card.is-closed { border-style: dashed; }
 .app-card.is-closed:hover { transform: none; background: var(--card); border-color: var(--border); box-shadow: none; }
 .closed-flag,
-.soon-flag,
-.best-flag {
+.soon-flag {
   align-self: flex-start;
   font-size: 0.66rem;
   font-weight: 700;
@@ -395,7 +394,6 @@ ul { padding: 0; list-style: none; }
   padding: 0.26rem 0.62rem;
   margin-bottom: -0.3rem;
 }
-.best-flag { color: var(--accent); border-color: rgba(10, 132, 255, 0.45); background: var(--accent-soft); }
 .app-icon-wrap { position: relative; display: inline-flex; flex: none; }
 .app-card.is-closed .app-icon { filter: grayscale(1); opacity: 0.5; box-shadow: none; }
 .app-card.is-closed .app-icon-wrap::after {
